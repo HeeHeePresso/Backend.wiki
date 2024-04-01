@@ -1,8 +1,8 @@
 메뉴 팀 자료
 
 # 메뉴 이미지 파일
-<details>
-<summary> 이미지 링크 목록</summary>
+<details open>
+<summary>이미지 링크 목록</summary>
 
 |순번|이미지|URL|
 |--|---|---|
