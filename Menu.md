@@ -12,6 +12,7 @@
 |4|<img src="https://github.com/HeeHeePresso/Backend/assets/49651099/44e92102-aac4-47f2-8938-1e53cb38cb69" height="100">|https://github.com/HeeHeePresso/Backend/assets/49651099/44e92102-aac4-47f2-8938-1e53cb38cb69|
 |5|<img src="https://github.com/HeeHeePresso/Backend/assets/49651099/e6ecb434-e975-4871-b53e-0699412c8aa6" height="100">|https://github.com/HeeHeePresso/Backend/assets/49651099/e6ecb434-e975-4871-b53e-0699412c8aa6|
 |6|<img src="https://github.com/HeeHeePresso/Backend/assets/49651099/f5009c10-9044-4da4-bc9c-6d4fa466bd8a" height="100">|https://github.com/HeeHeePresso/Backend/assets/49651099/f5009c10-9044-4da4-bc9c-6d4fa466bd8a|
+|999|<img src="https://github.com/HeeHeePresso/Backend/assets/49651099/7febfe0c-4aa9-47c1-8e74-cac555327349" height="100">|https://github.com/HeeHeePresso/Backend/assets/49651099/7febfe0c-4aa9-47c1-8e74-cac555327349|
 </details>
 
 # 메뉴 팀 API 목록
